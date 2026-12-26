@@ -50,6 +50,7 @@ export const useLazyContextValues = ({
 
   const isScrollUnmounted = useSharedValue(false);
   useLayoutEffect(() => {
+    isScrollUnmounted.value = false;
     return () => {
       isScrollUnmounted.value = true;
     };
